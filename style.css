@@ -1,0 +1,207 @@
+/* Base */
+body {
+  margin: 0;
+  background-color: #363636;
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Header */
+header.map {
+  background-image: url("6a7c88e1-f12c-4d27-a1e3-1314fcb039be.jfif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 8px solid #363636;
+  position: relative;
+}
+
+header.map::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1;
+}
+
+header.map h1,
+header.map p {
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 65px;
+  margin: 0;
+  text-shadow: 3px 3px 0 #423e3e, 0 0 4px rgba(0,0,0,0.2);
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* Banner */
+.banner {
+  min-height: 450px;
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed; /* parallax desktop */
+  display: flex;
+  align-items: flex-end; /* alinhamento inferior */
+  justify-content: flex-end; /* alinhamento à direita */
+  padding: 24px;
+  position: relative;
+  color: white;
+  overflow: hidden;
+}
+
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7));
+  z-index: 1;
+}
+
+.banner-content {
+  max-width: 800px;
+  background-color: rgba(0,0,0,0.3);
+  padding: 16px 24px;
+  border-radius: 8px;
+  border: 2px solid #ffffff33;
+  z-index: 2;
+  transition: transform 0.3s ease-in-out;
+  text-align: right;
+}
+
+.banner-content:hover {
+  transform: scale(1.05);
+}
+
+.banner-content h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 0 #756565, 3px 3px 0 rgba(0,0,0,0.3);
+  color: #ffffff;
+}
+
+/* Imagens dos banners */
+#banner1 { background-image: url("d223c0a9-8888-476a-ae98-df02b027128d.jfif"); }
+#banner2 { background-image: url("013f14dc-11d7-411e-8a63-6edab5ea0c48.jfif"); }
+#banner3 { background-image: url("c7d62cb7-74f2-4225-8a82-58573c774a30.jfif"); }
+#banner4 { background-image: url("8b0ec698-2127-47da-8bb5-e730c943ed6d.jfif"); }
+#banner5 { background-image: url("f17344b1-5ab5-4933-b76c-471248e68a5d.jfif"); }
+#banner6 { background-image: url("e047b16a-e8e6-4914-b66c-d48e5c84708a.jfif"); }
+#banner7 { background-image: url("777501ad-082f-44d8-8d53-6e708bda3e30.jfif"); }
+#banner8 { background-image: url("87da6b9f-2a42-4c06-8d7c-e3a3d7bf33d7.jfif"); }
+#banner9 { background-image: url("7fb689d5-3f73-4b1f-9e27-ab34d204b1cf.jfif"); }
+#banner10 { background-image: url("d7d15276-780d-4fb4-8d62-d10a27b5571e.jfif"); }
+
+.banner:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+/* Rodapé */
+footer {
+  background-color: #4E342E;
+  color: white;
+  text-align: center;
+  padding: 32px 16px;
+  margin-top: 48px;
+  border-top: 5px solid #3E2723;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Botão WhatsApp */
+.whatsapp-circle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.2s, background-color 0.3s;
+  z-index: 1000;
+}
+
+.whatsapp-circle img {
+  width: 30px;
+  height: 30px;
+}
+
+.whatsapp-circle:hover {
+  background-color: #20b954;
+  transform: scale(1.1);
+}
+
+/* Mapa */
+.map-section {
+  text-align: center;
+  margin: 20px auto;
+  color: white;
+}
+
+.map-section iframe {
+  width: 90%;
+  max-width: 600px;
+  aspect-ratio: 16 / 9;
+  display: block;
+  margin: 20px auto;
+  border-radius: 12px;
+  border: none;
+}
+
+.map-section h2 {
+  background-color: rgba(0,0,0,0.6);
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* --------- RESPONSIVO (mobile/tablet) --------- */
+@media (max-width: 768px) {
+  .banner {
+    min-height: 260px;
+    background-attachment: scroll !important;
+    background-size: cover;
+  }
+  
+  .banner-content {
+    padding: 12px 16px;
+    max-width: 90%;
+  }
+
+  .banner-content h2 {
+    font-size: 18px;
+  }
+
+  header.map h1 {
+    font-size: 36px;
+  }
+
+  header.map p {
+    font-size: 18px;
+  }
+}
+
+/* Safari iOS fallback */
+@supports (-webkit-touch-callout: none) {
+  .banner { background-attachment: scroll; }
+}
